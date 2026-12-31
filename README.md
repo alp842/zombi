@@ -1,2 +1,2 @@
 # zombi
-Türkçe bir zombi istilası oyunudur "Project Lazuros""dan esinleni
+Türkçe bir zombi istilası oyunudur "Project Lazuros""dan esinlenilmiştir
